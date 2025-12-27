@@ -1,0 +1,102 @@
+/* ================= GENERAL PAGE STYLE ================= */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ================= DAY MODE ================= */
+body.day {
+    background: #eafaf1;
+    color: #1f3d2b;
+}
+
+/* Container - DAY */
+body.day .container {
+    background: #7fc8a9;
+}
+
+/* Forecast card - DAY */
+body.day .forecast-card {
+    background: rgba(255, 255, 255, 0.6);
+    color: #1f3d2b;
+}
+
+/* ================= NIGHT MODE ================= */
+body.night {
+    background: #121212;
+    color: #ffffff;
+}
+
+/* Container - NIGHT */
+body.night .container {
+    background: #2f4f4f;
+}
+
+/* Forecast card - NIGHT */
+body.night .forecast-card {
+    background: rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+}
+
+/* ================= MAIN CONTAINER ================= */
+.container {
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(121, 120, 120, 0.3);
+}
+
+/* ================= INPUT FIELD ================= */
+input {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+/* ================= BUTTONS ================= */
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* ================= WEATHER RESULT ================= */
+#weatherResult {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* ================= FORECAST (HORIZONTAL) ================= */
+#forecast {
+    display: flex;
+    flex-direction: row;      
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    overflow-x: auto;         
+    padding-bottom: 10px;
+}
+
+/* Each forecast card */
+.forecast-card {
+    padding: 10px;
+    border-radius: 8px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;           
+}
+
+/* Forecast icon */
+.forecast-card img {
+    width: 40px;
+}
